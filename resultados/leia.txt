@@ -1,0 +1,1 @@
+Os gráficos presentes na pasta de resultados, foram obtidos a partir do Octave online. 
